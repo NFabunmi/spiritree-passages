@@ -10,5 +10,17 @@
     "orderIndex" : 1130,
     "passageText" : "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.",
     "verseRange" : "Verse 22 - 23"
+  },
+  {
+    "book" : "Genesis",
+    "chapter" : 1,
+    "day" : 1,
+    "fruit" : "Wildcard",
+    "id" : "Genesis-1-1",
+    "meaningText" : "It shows us that God is VERY powerful and made everything that exists.",
+    "month" : 12,
+    "orderIndex" : 1201,
+    "passageText" : "In the beginning God created the heavens and the earth.",
+    "verseRange" : "Verse 1"
   }
 ]
