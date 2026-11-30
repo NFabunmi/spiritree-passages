@@ -1,1 +1,14 @@
-
+[
+  {
+    "book" : "Galatians",
+    "chapter" : 5,
+    "day" : 30,
+    "fruit" : "Wildcard",
+    "id" : "Galatians-5-22-23",
+    "meaningText" : "As a child of God, good things grow inside me. It is always right to share love and kindness with others, even when I am judged for it.",
+    "month" : 11,
+    "orderIndex" : 1130,
+    "passageText" : "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.",
+    "verseRange" : "Verse 22 - 23"
+  }
+]
