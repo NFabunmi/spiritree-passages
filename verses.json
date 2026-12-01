@@ -22,29 +22,5 @@
     "orderIndex" : 1202,
     "passageText" : "In the beginning God created the heavens and the earth.",
     "verseRange" : "Verse 1"
-  },
-  {
-    "book" : "Ephesians",
-    "chapter" : 1,
-    "day" : 5,
-    "fruit" : "Wildcard",
-    "id" : "Ephesians-1-1-2",
-    "meaningText" : "Loving jesus is fun",
-    "month" : 12,
-    "orderIndex" : 1205,
-    "passageText" : "Paul, an apostle of Christ Jesus by the will of God, To the saints in Ephesus, the faithful in Christ Jesus: Grace and peace to you from God our Father and the Lord Jesus Christ.",
-    "verseRange" : "Verse 1 - 2"
-  },
-  {
-    "book" : "Galatians",
-    "chapter" : 5,
-    "day" : 6,
-    "fruit" : "Wildcard",
-    "id" : "Galatians-5-22-23",
-    "meaningText" : "ihpj[oip",
-    "month" : 12,
-    "orderIndex" : 1206,
-    "passageText" : "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.",
-    "verseRange" : "Verse 22 - 23"
   }
 ]
