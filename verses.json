@@ -24,18 +24,6 @@
     "verseRange" : "Verse 1"
   },
   {
-    "book" : "Galatians",
-    "chapter" : 5,
-    "day" : 4,
-    "fruit" : "Wildcard",
-    "id" : "Galatians-5-22-23",
-    "meaningText" : "upghpihphphpjpi",
-    "month" : 12,
-    "orderIndex" : 1204,
-    "passageText" : "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.",
-    "verseRange" : "Verse 22 - 23"
-  },
-  {
     "book" : "Ephesians",
     "chapter" : 1,
     "day" : 5,
