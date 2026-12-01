@@ -1,39 +1,39 @@
 [
   {
-    "book" : "Matthew",
+    "book" : "Genesis",
     "chapter" : 1,
     "day" : 1,
+    "fruit" : "Wildcard",
+    "id" : "Genesis-1-1",
+    "meaningText" : "It shows us that God is VERY powerful and made everything that exists.ogu",
+    "month" : 12,
+    "orderIndex" : 1201,
+    "passageText" : "In the beginning God created the heavens and the earth.",
+    "verseRange" : "Verse 1"
+  },
+  {
+    "book" : "Matthew",
+    "chapter" : 1,
+    "day" : 2,
     "fruit" : "Faithfulness",
     "id" : "Matthew-1-1-4",
     "meaningText" : "Be rejoiced god is coming to save you",
     "month" : 12,
-    "orderIndex" : 1201,
+    "orderIndex" : 1202,
     "passageText" : "This is the record of the genealogy of Jesus Christ, the son of David, the son of Abraham: Abraham was the father of Isaac, Isaac the father of Jacob, and Jacob the father of Judah and his brothers. Judah was the father of Perez and Zerah by Tamar, Perez the father of Hezron, and Hezron the father of Ram. Ram was the father of Amminadab, Amminadab the father of Nahshon, and Nahshon the father of Salmon.",
     "verseRange" : "Verse 1 - 4"
   },
   {
     "book" : "Ephesians",
     "chapter" : 1,
-    "day" : 2,
+    "day" : 3,
     "fruit" : "Wildcard",
     "id" : "Ephesians-1-1-2",
     "meaningText" : "Loving jesus is fun",
     "month" : 12,
-    "orderIndex" : 1202,
+    "orderIndex" : 1203,
     "passageText" : "Paul, an apostle of Christ Jesus by the will of God, To the saints in Ephesus, the faithful in Christ Jesus: Grace and peace to you from God our Father and the Lord Jesus Christ.",
     "verseRange" : "Verse 1 - 2"
-  },
-  {
-    "book" : "Genesis",
-    "chapter" : 1,
-    "day" : 3,
-    "fruit" : "Wildcard",
-    "id" : "Genesis-1-1",
-    "meaningText" : "It shows us that God is VERY powerful and made everything that exists.ogu",
-    "month" : 12,
-    "orderIndex" : 1203,
-    "passageText" : "In the beginning God created the heavens and the earth.",
-    "verseRange" : "Verse 1"
   },
   {
     "book" : "Galatians",
