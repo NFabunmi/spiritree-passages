@@ -1,15 +1,15 @@
 [
   {
     "book" : "Matthew",
-    "chapter" : 1,
+    "chapter" : 11,
     "day" : 1,
     "fruit" : "Faithfulness",
-    "id" : "Matthew-1-1-4",
+    "id" : "Matthew-11-11",
     "meaningText" : "Be rejoiced god is coming to save you",
     "month" : 12,
     "orderIndex" : 1201,
-    "passageText" : "This is the record of the genealogy of Jesus Christ, the son of David, the son of Abraham: Abraham was the father of Isaac, Isaac the father of Jacob, and Jacob the father of Judah and his brothers. Judah was the father of Perez and Zerah by Tamar, Perez the father of Hezron, and Hezron the father of Ram. Ram was the father of Amminadab, Amminadab the father of Nahshon, and Nahshon the father of Salmon.",
-    "verseRange" : "Verse 1 - 4"
+    "passageText" : "Truly I tell you, among those born of women there has risen no one greater than John the Baptist. Yet even the least in the kingdom of heaven is greater than he.",
+    "verseRange" : "Verse 11"
   },
   {
     "book" : "Genesis",
