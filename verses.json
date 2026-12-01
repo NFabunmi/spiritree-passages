@@ -1,5 +1,17 @@
 [
   {
+    "book" : "Ephesians",
+    "chapter" : 1,
+    "day" : 1,
+    "fruit" : "Wildcard",
+    "id" : "Ephesians-1-1-2",
+    "meaningText" : "Loving jesus is fun",
+    "month" : 12,
+    "orderIndex" : 1201,
+    "passageText" : "Paul, an apostle of Christ Jesus by the will of God, To the saints in Ephesus, the faithful in Christ Jesus: Grace and peace to you from God our Father and the Lord Jesus Christ.",
+    "verseRange" : "Verse 1 - 2"
+  },
+  {
     "book" : "Genesis",
     "chapter" : 1,
     "day" : 2,
