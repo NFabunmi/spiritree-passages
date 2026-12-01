@@ -1,14 +1,14 @@
 [
   {
     "book" : "Genesis",
-    "chapter" : 1,
-    "day" : 1,
+    "chapter" : 4,
+    "day" : 2,
     "fruit" : "Wildcard",
-    "id" : "Genesis-1-1",
+    "id" : "Genesis-4-1",
     "meaningText" : "It shows us that God is VERY powerful and made everything that exists.",
     "month" : 12,
-    "orderIndex" : 1201,
-    "passageText" : "In the beginning God created the heavens and the earth.",
+    "orderIndex" : 1202,
+    "passageText" : "And Adam had relations with his wife Eve, and she conceived and gave birth to Cain. “With the help of the LORD I have brought forth a man,” she said.",
     "verseRange" : "Verse 1"
   }
 ]
