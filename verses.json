@@ -37,5 +37,18 @@
     "orderIndex" : 1204,
     "passageText" : "So also, when we were children, we were enslaved under the basic principles of the world.",
     "verseRange" : "Verse 3"
+  },
+  {
+    "book" : "Galatians",
+    "chapter" : 5,
+    "day" : 5,
+    "deepMeaningText" : "These good actions are not rules I have to force myself to follow. Instead, they naturally grow in my life as I let God's Holy Spirit guide my heart and actions.",
+    "fruit" : "Faithfulness",
+    "id" : "Galatians-5-22-23",
+    "meaningText" : "When God's Spirit helps me, I can show love, joy, and kindness to the people around me every single day.",
+    "month" : 12,
+    "orderIndex" : 1205,
+    "passageText" : "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.",
+    "verseRange" : "Verse 22 - 23"
   }
 ]
