@@ -12,27 +12,15 @@
     "verseRange" : "Verse 11"
   },
   {
-    "book" : "Genesis",
+    "book" : "Leviticus",
     "chapter" : 1,
     "day" : 2,
     "fruit" : "Wildcard",
-    "id" : "Genesis-1-1",
+    "id" : "Leviticus-1-1",
     "meaningText" : "It shows us that God is VERY powerful and made everything that exists.ogu",
     "month" : 12,
     "orderIndex" : 1202,
-    "passageText" : "In the beginning God created the heavens and the earth.",
+    "passageText" : "Then the LORD called to Moses and spoke to him from the Tent of Meeting, saying,",
     "verseRange" : "Verse 1"
-  },
-  {
-    "book" : "Galatians",
-    "chapter" : 5,
-    "day" : 6,
-    "fruit" : "Wildcard",
-    "id" : "Galatians-5-22-23",
-    "meaningText" : "ihpj[oip",
-    "month" : 12,
-    "orderIndex" : 1206,
-    "passageText" : "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.",
-    "verseRange" : "Verse 22 - 23"
   }
 ]
