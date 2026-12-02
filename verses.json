@@ -1,17 +1,5 @@
 [
   {
-    "book" : "Matthew",
-    "chapter" : 11,
-    "day" : 1,
-    "fruit" : "Faithfulness",
-    "id" : "Matthew-11-11",
-    "meaningText" : "Be rejoiced god is coming to save you",
-    "month" : 12,
-    "orderIndex" : 1201,
-    "passageText" : "Truly I tell you, among those born of women there has risen no one greater than John the Baptist. Yet even the least in the kingdom of heaven is greater than he.",
-    "verseRange" : "Verse 11"
-  },
-  {
     "book" : "Leviticus",
     "chapter" : 1,
     "day" : 2,
