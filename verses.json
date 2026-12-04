@@ -1,3 +1,15 @@
 [
-
+  {
+    "book" : "Proverbs",
+    "chapter" : 3,
+    "day" : 4,
+    "deepMeaningText" : "I understand that holding tightly to unfailing love and faithfulness means letting God's loyal character guide my daily friendships, shaping my heart so my actions remain genuinely kind and trustworthy.",
+    "fruit" : "Faithfulness",
+    "id" : "Proverbs-3-3",
+    "meaningText" : "I want to keep love and loyalty close to my heart every single day so I can treat others with kindness.",
+    "month" : 12,
+    "orderIndex" : 1204,
+    "passageText" : "Never let loving devotion or faithfulness leave you; bind them around your neck, write them on the tablet of your heart.",
+    "verseRange" : "Verse 3"
+  }
 ]
