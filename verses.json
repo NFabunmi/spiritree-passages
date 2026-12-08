@@ -39,16 +39,16 @@
     "verseRange" : "Verse 1"
   },
   {
-    "book" : "Matthew",
-    "chapter" : 19,
+    "book" : "Psalm",
+    "chapter" : 119,
     "day" : 8,
-    "deepMeaningText" : "When Jesus explains that God joins a husband and wife together, I realize how sacred marriage is. This challenges me to value lifelong loyalty and keep my own promises with absolute faithfulness.",
-    "fruit" : "Wildcard",
-    "id" : "Matthew-19-6-7",
-    "meaningText" : "I understand that God creates marriage to last forever, showing me how much He values commitment and promises.",
+    "deepMeaningText" : "Even when I wander away like a lost sheep, God lovingly comes looking for me. This reminds me that I can always rely on His rules to guide me safely back home.",
+    "fruit" : "Faithfulness",
+    "id" : "Psalm-119-175-176",
+    "meaningText" : "When I make mistakes and wander away, I can ask God to find me and help me live for Him.",
     "month" : 12,
     "orderIndex" : 1208,
-    "passageText" : "So they are no longer two, but one flesh. Therefore what God has joined together, let man not separate.” “Why then,” they asked, “did Moses order a man to give his wife a certificate of divorce and send her away?”",
-    "verseRange" : "Verse 6 - 7"
+    "passageText" : "Let me live to praise You; may Your judgments sustain me. I have strayed like a lost sheep; seek Your servant, for I have not forgotten Your commandments.",
+    "verseRange" : "Verse 175 - 176"
   }
 ]
