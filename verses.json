@@ -52,16 +52,16 @@
     "verseRange" : "Verse 175 - 176"
   },
   {
-    "book" : "Philippians",
-    "chapter" : 4,
+    "book" : "John",
+    "chapter" : 15,
     "day" : 9,
-    "deepMeaningText" : "I understand Paul wrote this while in prison, proving true joy comes from Jesus, not easy circumstances. Therefore, I can celebrate God's goodness constantly, trusting Him deeply even on my hardest days.",
-    "fruit" : "Joy",
-    "id" : "Philippians-4-4",
-    "meaningText" : "I can choose to be happy in God no matter what happens, because His love for me never changes.",
+    "deepMeaningText" : "Jesus compares Himself to a vine and me to a branch. I realize that staying connected to Him is the only way I can grow and do what is right.",
+    "fruit" : "Wildcard",
+    "id" : "John-15-5",
+    "meaningText" : "I know Jesus is my true source of life. Staying close to Him helps me do good things every single day.",
     "month" : 12,
     "orderIndex" : 1209,
-    "passageText" : "Rejoice in the Lord always. I will say it again: Rejoice!",
-    "verseRange" : "Verse 4"
+    "passageText" : "I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing.",
+    "verseRange" : "Verse 5"
   }
 ]
