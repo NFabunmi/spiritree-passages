@@ -1,28 +1,3 @@
 [
-  {
-    "book" : "Psalm",
-    "chapter" : 119,
-    "day" : 8,
-    "deepMeaningText" : "Even when I wander away like a lost sheep, God lovingly comes looking for me. This reminds me that I can always rely on His rules to guide me safely back home.",
-    "fruit" : "Faithfulness",
-    "id" : "Psalm-119-175-176",
-    "meaningText" : "When I make mistakes and wander away, I can ask God to find me and help me live for Him.",
-    "month" : 12,
-    "orderIndex" : 1208,
-    "passageText" : "Let me live to praise You; may Your judgments sustain me. I have strayed like a lost sheep; seek Your servant, for I have not forgotten Your commandments.",
-    "verseRange" : "Verse 175 - 176"
-  },
-  {
-    "book" : "John",
-    "chapter" : 15,
-    "day" : 9,
-    "deepMeaningText" : "Jesus compares Himself to a vine and me to a branch. I realize that staying connected to Him is the only way I can grow and do what is right.",
-    "fruit" : "Wildcard",
-    "id" : "John-15-5",
-    "meaningText" : "I know Jesus is my true source of life. Staying close to Him helps me do good things every single day.",
-    "month" : 12,
-    "orderIndex" : 1209,
-    "passageText" : "I am the vine and you are the branches. The one who remains in Me, and I in him, will bear much fruit. For apart from Me you can do nothing.",
-    "verseRange" : "Verse 5"
-  }
+
 ]
