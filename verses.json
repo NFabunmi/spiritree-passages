@@ -1,5 +1,18 @@
 [
   {
+    "book" : "Psalm",
+    "chapter" : 119,
+    "day" : 8,
+    "deepMeaningText" : "Even when I wander away like a lost sheep, God lovingly comes looking for me. This reminds me that I can always rely on His rules to guide me safely back home.",
+    "fruit" : "Faithfulness",
+    "id" : "Psalm-119-175-176",
+    "meaningText" : "When I make mistakes and wander away, I can ask God to find me and help me live for Him.",
+    "month" : 12,
+    "orderIndex" : 1208,
+    "passageText" : "Let me live to praise You; may Your judgments sustain me. I have strayed like a lost sheep; seek Your servant, for I have not forgotten Your commandments.",
+    "verseRange" : "Verse 175 - 176"
+  },
+  {
     "book" : "John",
     "chapter" : 15,
     "day" : 9,
