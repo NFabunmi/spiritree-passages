@@ -1,5 +1,18 @@
 [
   {
+    "book" : "Galatians",
+    "chapter" : 5,
+    "day" : 18,
+    "deepMeaningText" : "I understand that living God's way means letting His Spirit shape my character daily. As I grow, my choices will naturally reflect His love, joy, and peace in everything I do.",
+    "fruit" : "Wildcard",
+    "id" : "Galatians-5-22-23",
+    "meaningText" : "When God's Spirit works in me, my life starts showing wonderful qualities like love, kindness, and patience instead of anger.",
+    "month" : 2,
+    "orderIndex" : 218,
+    "passageText" : "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.",
+    "verseRange" : "Verse 22 - 23"
+  },
+  {
     "book" : "Philippians",
     "chapter" : 1,
     "day" : 17,
