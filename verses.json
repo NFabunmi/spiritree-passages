@@ -63,5 +63,18 @@
     "orderIndex" : 1220,
     "passageText" : "There was a man in the land of Uz whose name was Job. And this man was blameless and upright, fearing God and shunning evil. He had seven sons and three daughters, and he owned 7,000 sheep, 3,000 camels, 500 yoke of oxen, 500 female donkeys, and a very large number of servants. Job was the greatest man of all the people of the East.",
     "verseRange" : "Verse 1 - 3"
+  },
+  {
+    "book" : "Proverbs",
+    "chapter" : 15,
+    "day" : 22,
+    "deepMeaningText" : "This proverb shows me how much power my words hold in any conflict. If I choose a calm and gentle reply, I can stop anger from growing and bring peace to the situation instead.",
+    "fruit" : "Gentleness",
+    "id" : "Proverbs-15-1",
+    "meaningText" : "When I speak kindly during an argument, I can help calm anger instead of making things worse.",
+    "month" : 12,
+    "orderIndex" : 1222,
+    "passageText" : "A gentle answer turns away wrath, but a harsh word stirs up anger.",
+    "verseRange" : "Verse 1"
   }
 ]
