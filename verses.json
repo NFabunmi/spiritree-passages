@@ -65,6 +65,19 @@
     "verseRange" : "Verse 1 - 3"
   },
   {
+    "book" : "Colossians",
+    "chapter" : 2,
+    "day" : 21,
+    "deepMeaningText" : "I remember that Jesus holds all true wisdom and knowledge. This helps me stay close to Him so I can easily spot tricky ideas that sound good but actually pull me away from the truth.",
+    "fruit" : "Wildcard",
+    "id" : "Colossians-2-3-4",
+    "meaningText" : "I know that all true wisdom is found in Jesus, so I will not let clever words trick me.",
+    "month" : 12,
+    "orderIndex" : 1221,
+    "passageText" : "in whom are hidden all the treasures of wisdom and knowledge. I say this so that no one will deceive you by smooth rhetoric.",
+    "verseRange" : "Verse 3 - 4"
+  },
+  {
     "book" : "Proverbs",
     "chapter" : 15,
     "day" : 22,
