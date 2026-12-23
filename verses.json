@@ -89,5 +89,18 @@
     "orderIndex" : 1222,
     "passageText" : "A gentle answer turns away wrath, but a harsh word stirs up anger.",
     "verseRange" : "Verse 1"
+  },
+  {
+    "book" : "Colossians",
+    "chapter" : 3,
+    "day" : 23,
+    "deepMeaningText" : "My spiritual life is securely hidden with Christ in God, meaning my true identity is safe. When Jesus returns in glory, I will share in that wonderful new reality too.",
+    "fruit" : "Faithfulness",
+    "id" : "Colossians-3-3-4",
+    "meaningText" : "Because my old way of living is gone, my true life is safely kept by Jesus and God right now.",
+    "month" : 12,
+    "orderIndex" : 1223,
+    "passageText" : "For you died, and your life is now hidden with Christ in God. When Christ, who is your life, appears, then you also will appear with Him in glory.",
+    "verseRange" : "Verse 3 - 4"
   }
 ]
